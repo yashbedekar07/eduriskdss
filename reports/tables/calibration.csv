@@ -1,0 +1,13 @@
+Version,band,n,predicted,observed
+After first period (G1 known),0-10%,550,2.9,0.5
+After first period (G1 known),10-20%,132,14.8,15.2
+After first period (G1 known),20-30%,68,24.4,29.4
+After first period (G1 known),30-50%,113,40.1,42.5
+After first period (G1 known),50-70%,73,59.7,60.3
+After first period (G1 known),70-100%,108,83.7,88.0
+Start of year (no grades yet),0-10%,279,6.8,5.7
+Start of year (no grades yet),10-20%,344,14.5,15.1
+Start of year (no grades yet),20-30%,200,24.6,27.0
+Start of year (no grades yet),30-50%,131,38.1,38.9
+Start of year (no grades yet),50-70%,46,59.2,54.3
+Start of year (no grades yet),70-100%,44,80.7,72.7

@@ -1,0 +1,6 @@
+Version,Model,ROC-AUC,PR-AUC,Recall,Precision,Flagged %,Brier,ROC-AUC sd
+After first period (G1 known),Logistic Regression,0.933,0.731,0.851,0.557,27.312,0.079,0.001
+After first period (G1 known),Random Forest,0.931,0.737,0.847,0.561,26.976,0.08,0.002
+Start of year (no grades yet),Logistic Regression,0.779,0.443,0.866,0.289,53.616,0.124,0.003
+Start of year (no grades yet),Random Forest,0.789,0.429,0.846,0.31,48.806,0.123,0.003
+After first period (G1 known),Simple rule: G1 below 10,0.934,0.699,0.831,0.579,25.631,,

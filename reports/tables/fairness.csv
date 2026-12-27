@@ -1,0 +1,17 @@
+Version,Group,Value,Enrolments,Fail rate %,Flagged %,Recall %,False alarm %
+After first period (G1 known),Sex,female,591,21.2,28.9,82.4,14.6
+After first period (G1 known),Sex,male,453,23.2,30.7,81.9,15.2
+After first period (G1 known),School,Gabriel Pereira,772,18.8,25.3,80.0,12.6
+After first period (G1 known),School,Mousinho da Silveira,272,31.2,42.3,85.9,22.5
+After first period (G1 known),Home area,rural,285,27.0,37.5,81.8,21.2
+After first period (G1 known),Home area,urban,759,20.2,26.7,82.4,12.7
+After first period (G1 known),Course,Mathematics,395,32.9,42.5,83.8,22.3
+After first period (G1 known),Course,Portuguese,649,15.4,21.9,80.0,11.3
+Start of year (no grades yet),Sex,female,591,21.2,56.9,87.2,48.7
+Start of year (no grades yet),Sex,male,453,23.2,55.2,84.8,46.3
+Start of year (no grades yet),School,Gabriel Pereira,772,18.8,49.0,85.5,40.5
+Start of year (no grades yet),School,Mousinho da Silveira,272,31.2,76.5,87.1,71.7
+Start of year (no grades yet),Home area,rural,285,27.0,69.1,88.3,62.0
+Start of year (no grades yet),Home area,urban,759,20.2,51.3,85.0,42.7
+Start of year (no grades yet),Course,Mathematics,395,32.9,83.5,92.3,79.2
+Start of year (no grades yet),Course,Portuguese,649,15.4,39.4,78.0,32.4

@@ -1,0 +1,481 @@
+course,slots,ranking,reached,share of failing %
+math,1,DSS after first period,1.0,0.77
+math,1,DSS at start of year,0.67,0.51
+math,1,Ranking by G1 alone,1.0,0.77
+math,1,Random selection,0.33,0.25
+math,2,DSS after first period,2.0,1.54
+math,2,DSS at start of year,1.67,1.28
+math,2,Ranking by G1 alone,2.0,1.54
+math,2,Random selection,0.66,0.51
+math,3,DSS after first period,3.0,2.31
+math,3,DSS at start of year,2.67,2.05
+math,3,Ranking by G1 alone,3.0,2.31
+math,3,Random selection,0.99,0.76
+math,4,DSS after first period,4.0,3.08
+math,4,DSS at start of year,3.33,2.56
+math,4,Ranking by G1 alone,4.0,3.08
+math,4,Random selection,1.32,1.01
+math,5,DSS after first period,5.0,3.85
+math,5,DSS at start of year,4.0,3.08
+math,5,Ranking by G1 alone,5.0,3.85
+math,5,Random selection,1.65,1.27
+math,6,DSS after first period,6.0,4.62
+math,6,DSS at start of year,5.0,3.85
+math,6,Ranking by G1 alone,6.0,4.62
+math,6,Random selection,1.97,1.52
+math,7,DSS after first period,7.0,5.38
+math,7,DSS at start of year,5.67,4.36
+math,7,Ranking by G1 alone,7.0,5.38
+math,7,Random selection,2.3,1.77
+math,8,DSS after first period,8.0,6.15
+math,8,DSS at start of year,6.33,4.87
+math,8,Ranking by G1 alone,8.0,6.15
+math,8,Random selection,2.63,2.03
+math,9,DSS after first period,9.0,6.92
+math,9,DSS at start of year,7.0,5.38
+math,9,Ranking by G1 alone,9.0,6.92
+math,9,Random selection,2.96,2.28
+math,10,DSS after first period,10.0,7.69
+math,10,DSS at start of year,7.33,5.64
+math,10,Ranking by G1 alone,9.96,7.66
+math,10,Random selection,3.29,2.53
+math,11,DSS after first period,11.0,8.46
+math,11,DSS at start of year,8.0,6.15
+math,11,Ranking by G1 alone,10.92,8.4
+math,11,Random selection,3.62,2.78
+math,12,DSS after first period,12.0,9.23
+math,12,DSS at start of year,9.0,6.92
+math,12,Ranking by G1 alone,11.88,9.13
+math,12,Random selection,3.95,3.04
+math,13,DSS after first period,13.0,10.0
+math,13,DSS at start of year,10.0,7.69
+math,13,Ranking by G1 alone,12.83,9.87
+math,13,Random selection,4.28,3.29
+math,14,DSS after first period,14.0,10.77
+math,14,DSS at start of year,10.0,7.69
+math,14,Ranking by G1 alone,13.79,10.61
+math,14,Random selection,4.61,3.54
+math,15,DSS after first period,15.0,11.54
+math,15,DSS at start of year,10.67,8.21
+math,15,Ranking by G1 alone,14.75,11.35
+math,15,Random selection,4.94,3.8
+math,16,DSS after first period,16.0,12.31
+math,16,DSS at start of year,11.67,8.97
+math,16,Ranking by G1 alone,15.71,12.08
+math,16,Random selection,5.27,4.05
+math,17,DSS after first period,17.0,13.08
+math,17,DSS at start of year,12.67,9.74
+math,17,Ranking by G1 alone,16.67,12.82
+math,17,Random selection,5.59,4.3
+math,18,DSS after first period,18.0,13.85
+math,18,DSS at start of year,13.33,10.26
+math,18,Ranking by G1 alone,17.62,13.56
+math,18,Random selection,5.92,4.56
+math,19,DSS after first period,19.0,14.62
+math,19,DSS at start of year,14.33,11.03
+math,19,Ranking by G1 alone,18.58,14.29
+math,19,Random selection,6.25,4.81
+math,20,DSS after first period,19.67,15.13
+math,20,DSS at start of year,15.33,11.79
+math,20,Ranking by G1 alone,19.54,15.03
+math,20,Random selection,6.58,5.06
+math,21,DSS after first period,20.33,15.64
+math,21,DSS at start of year,16.33,12.56
+math,21,Ranking by G1 alone,20.5,15.77
+math,21,Random selection,6.91,5.32
+math,22,DSS after first period,21.33,16.41
+math,22,DSS at start of year,16.67,12.82
+math,22,Ranking by G1 alone,21.46,16.51
+math,22,Random selection,7.24,5.57
+math,23,DSS after first period,22.33,17.18
+math,23,DSS at start of year,17.67,13.59
+math,23,Ranking by G1 alone,22.42,17.24
+math,23,Random selection,7.57,5.82
+math,24,DSS after first period,23.33,17.95
+math,24,DSS at start of year,18.33,14.1
+math,24,Ranking by G1 alone,23.38,17.98
+math,24,Random selection,7.9,6.08
+math,25,DSS after first period,24.33,18.72
+math,25,DSS at start of year,19.33,14.87
+math,25,Ranking by G1 alone,24.33,18.72
+math,25,Random selection,8.23,6.33
+math,26,DSS after first period,25.0,19.23
+math,26,DSS at start of year,19.67,15.13
+math,26,Ranking by G1 alone,25.29,19.46
+math,26,Random selection,8.56,6.58
+math,27,DSS after first period,26.0,20.0
+math,27,DSS at start of year,20.33,15.64
+math,27,Ranking by G1 alone,26.25,20.19
+math,27,Random selection,8.89,6.84
+math,28,DSS after first period,27.0,20.77
+math,28,DSS at start of year,20.67,15.9
+math,28,Ranking by G1 alone,27.21,20.93
+math,28,Random selection,9.22,7.09
+math,29,DSS after first period,27.33,21.03
+math,29,DSS at start of year,21.33,16.41
+math,29,Ranking by G1 alone,28.17,21.67
+math,29,Random selection,9.54,7.34
+math,30,DSS after first period,28.33,21.79
+math,30,DSS at start of year,22.33,17.18
+math,30,Ranking by G1 alone,29.12,22.4
+math,30,Random selection,9.87,7.59
+math,31,DSS after first period,29.33,22.56
+math,31,DSS at start of year,23.0,17.69
+math,31,Ranking by G1 alone,30.08,23.14
+math,31,Random selection,10.2,7.85
+math,32,DSS after first period,30.33,23.33
+math,32,DSS at start of year,24.0,18.46
+math,32,Ranking by G1 alone,31.04,23.88
+math,32,Random selection,10.53,8.1
+math,33,DSS after first period,31.33,24.1
+math,33,DSS at start of year,24.33,18.72
+math,33,Ranking by G1 alone,32.0,24.62
+math,33,Random selection,10.86,8.35
+math,34,DSS after first period,32.33,24.87
+math,34,DSS at start of year,25.0,19.23
+math,34,Ranking by G1 alone,32.84,25.26
+math,34,Random selection,11.19,8.61
+math,35,DSS after first period,33.33,25.64
+math,35,DSS at start of year,25.67,19.74
+math,35,Ranking by G1 alone,33.68,25.9
+math,35,Random selection,11.52,8.86
+math,36,DSS after first period,34.0,26.15
+math,36,DSS at start of year,26.0,20.0
+math,36,Ranking by G1 alone,34.51,26.55
+math,36,Random selection,11.85,9.11
+math,37,DSS after first period,35.0,26.92
+math,37,DSS at start of year,26.33,20.26
+math,37,Ranking by G1 alone,35.35,27.19
+math,37,Random selection,12.18,9.37
+math,38,DSS after first period,35.67,27.44
+math,38,DSS at start of year,27.0,20.77
+math,38,Ranking by G1 alone,36.19,27.84
+math,38,Random selection,12.51,9.62
+math,39,DSS after first period,36.67,28.21
+math,39,DSS at start of year,27.33,21.03
+math,39,Ranking by G1 alone,37.03,28.48
+math,39,Random selection,12.84,9.87
+math,40,DSS after first period,37.0,28.46
+math,40,DSS at start of year,27.67,21.28
+math,40,Ranking by G1 alone,37.86,29.13
+math,40,Random selection,13.16,10.13
+math,41,DSS after first period,38.0,29.23
+math,41,DSS at start of year,28.0,21.54
+math,41,Ranking by G1 alone,38.7,29.77
+math,41,Random selection,13.49,10.38
+math,42,DSS after first period,39.0,30.0
+math,42,DSS at start of year,28.33,21.79
+math,42,Ranking by G1 alone,39.54,30.42
+math,42,Random selection,13.82,10.63
+math,43,DSS after first period,40.0,30.77
+math,43,DSS at start of year,28.33,21.79
+math,43,Ranking by G1 alone,40.38,31.06
+math,43,Random selection,14.15,10.89
+math,44,DSS after first period,41.0,31.54
+math,44,DSS at start of year,28.67,22.05
+math,44,Ranking by G1 alone,41.22,31.7
+math,44,Random selection,14.48,11.14
+math,45,DSS after first period,42.0,32.31
+math,45,DSS at start of year,29.67,22.82
+math,45,Ranking by G1 alone,42.05,32.35
+math,45,Random selection,14.81,11.39
+math,46,DSS after first period,43.0,33.08
+math,46,DSS at start of year,30.33,23.33
+math,46,Ranking by G1 alone,42.89,32.99
+math,46,Random selection,15.14,11.65
+math,47,DSS after first period,44.0,33.85
+math,47,DSS at start of year,31.33,24.1
+math,47,Ranking by G1 alone,43.73,33.64
+math,47,Random selection,15.47,11.9
+math,48,DSS after first period,44.67,34.36
+math,48,DSS at start of year,31.33,24.1
+math,48,Ranking by G1 alone,44.57,34.28
+math,48,Random selection,15.8,12.15
+math,49,DSS after first period,45.33,34.87
+math,49,DSS at start of year,32.33,24.87
+math,49,Ranking by G1 alone,45.41,34.93
+math,49,Random selection,16.13,12.41
+math,50,DSS after first period,46.33,35.64
+math,50,DSS at start of year,32.67,25.13
+math,50,Ranking by G1 alone,46.24,35.57
+math,50,Random selection,16.46,12.66
+math,51,DSS after first period,47.0,36.15
+math,51,DSS at start of year,33.0,25.38
+math,51,Ranking by G1 alone,47.08,36.22
+math,51,Random selection,16.78,12.91
+math,52,DSS after first period,48.0,36.92
+math,52,DSS at start of year,33.33,25.64
+math,52,Ranking by G1 alone,47.92,36.86
+math,52,Random selection,17.11,13.16
+math,53,DSS after first period,49.0,37.69
+math,53,DSS at start of year,34.0,26.15
+math,53,Ranking by G1 alone,48.76,37.51
+math,53,Random selection,17.44,13.42
+math,54,DSS after first period,49.67,38.21
+math,54,DSS at start of year,34.67,26.67
+math,54,Ranking by G1 alone,49.59,38.15
+math,54,Random selection,17.77,13.67
+math,55,DSS after first period,50.67,38.97
+math,55,DSS at start of year,35.33,27.18
+math,55,Ranking by G1 alone,50.43,38.79
+math,55,Random selection,18.1,13.92
+math,56,DSS after first period,51.67,39.74
+math,56,DSS at start of year,35.67,27.44
+math,56,Ranking by G1 alone,51.27,39.44
+math,56,Random selection,18.43,14.18
+math,57,DSS after first period,52.67,40.51
+math,57,DSS at start of year,36.33,27.95
+math,57,Ranking by G1 alone,52.11,40.08
+math,57,Random selection,18.76,14.43
+math,58,DSS after first period,53.33,41.03
+math,58,DSS at start of year,37.0,28.46
+math,58,Ranking by G1 alone,52.95,40.73
+math,58,Random selection,19.09,14.68
+math,59,DSS after first period,54.0,41.54
+math,59,DSS at start of year,38.0,29.23
+math,59,Ranking by G1 alone,53.78,41.37
+math,59,Random selection,19.42,14.94
+math,60,DSS after first period,54.67,42.05
+math,60,DSS at start of year,38.33,29.49
+math,60,Ranking by G1 alone,54.62,42.02
+math,60,Random selection,19.75,15.19
+portuguese,1,DSS after first period,0.0,0.0
+portuguese,1,DSS at start of year,1.0,1.0
+portuguese,1,Ranking by G1 alone,0.0,0.0
+portuguese,1,Random selection,0.15,0.15
+portuguese,2,DSS after first period,1.0,1.0
+portuguese,2,DSS at start of year,1.33,1.33
+portuguese,2,Ranking by G1 alone,1.0,1.0
+portuguese,2,Random selection,0.31,0.31
+portuguese,3,DSS after first period,2.0,2.0
+portuguese,3,DSS at start of year,1.67,1.67
+portuguese,3,Ranking by G1 alone,2.0,2.0
+portuguese,3,Random selection,0.46,0.46
+portuguese,4,DSS after first period,3.0,3.0
+portuguese,4,DSS at start of year,2.67,2.67
+portuguese,4,Ranking by G1 alone,3.0,3.0
+portuguese,4,Random selection,0.62,0.62
+portuguese,5,DSS after first period,4.0,4.0
+portuguese,5,DSS at start of year,3.0,3.0
+portuguese,5,Ranking by G1 alone,4.0,4.0
+portuguese,5,Random selection,0.77,0.77
+portuguese,6,DSS after first period,4.67,4.67
+portuguese,6,DSS at start of year,3.67,3.67
+portuguese,6,Ranking by G1 alone,5.0,5.0
+portuguese,6,Random selection,0.92,0.92
+portuguese,7,DSS after first period,5.67,5.67
+portuguese,7,DSS at start of year,4.0,4.0
+portuguese,7,Ranking by G1 alone,6.0,6.0
+portuguese,7,Random selection,1.08,1.08
+portuguese,8,DSS after first period,6.67,6.67
+portuguese,8,DSS at start of year,4.33,4.33
+portuguese,8,Ranking by G1 alone,7.0,7.0
+portuguese,8,Random selection,1.23,1.23
+portuguese,9,DSS after first period,7.67,7.67
+portuguese,9,DSS at start of year,5.0,5.0
+portuguese,9,Ranking by G1 alone,7.89,7.89
+portuguese,9,Random selection,1.39,1.39
+portuguese,10,DSS after first period,8.67,8.67
+portuguese,10,DSS at start of year,5.33,5.33
+portuguese,10,Ranking by G1 alone,8.78,8.78
+portuguese,10,Random selection,1.54,1.54
+portuguese,11,DSS after first period,9.33,9.33
+portuguese,11,DSS at start of year,6.33,6.33
+portuguese,11,Ranking by G1 alone,9.67,9.67
+portuguese,11,Random selection,1.69,1.69
+portuguese,12,DSS after first period,10.33,10.33
+portuguese,12,DSS at start of year,6.67,6.67
+portuguese,12,Ranking by G1 alone,10.56,10.56
+portuguese,12,Random selection,1.85,1.85
+portuguese,13,DSS after first period,11.0,11.0
+portuguese,13,DSS at start of year,7.67,7.67
+portuguese,13,Ranking by G1 alone,11.44,11.44
+portuguese,13,Random selection,2.0,2.0
+portuguese,14,DSS after first period,12.0,12.0
+portuguese,14,DSS at start of year,8.33,8.33
+portuguese,14,Ranking by G1 alone,12.33,12.33
+portuguese,14,Random selection,2.16,2.16
+portuguese,15,DSS after first period,12.67,12.67
+portuguese,15,DSS at start of year,9.0,9.0
+portuguese,15,Ranking by G1 alone,13.22,13.22
+portuguese,15,Random selection,2.31,2.31
+portuguese,16,DSS after first period,13.67,13.67
+portuguese,16,DSS at start of year,10.0,10.0
+portuguese,16,Ranking by G1 alone,14.11,14.11
+portuguese,16,Random selection,2.47,2.47
+portuguese,17,DSS after first period,14.33,14.33
+portuguese,17,DSS at start of year,10.67,10.67
+portuguese,17,Ranking by G1 alone,15.0,15.0
+portuguese,17,Random selection,2.62,2.62
+portuguese,18,DSS after first period,15.0,15.0
+portuguese,18,DSS at start of year,11.0,11.0
+portuguese,18,Ranking by G1 alone,15.82,15.82
+portuguese,18,Random selection,2.77,2.77
+portuguese,19,DSS after first period,16.0,16.0
+portuguese,19,DSS at start of year,11.33,11.33
+portuguese,19,Ranking by G1 alone,16.64,16.64
+portuguese,19,Random selection,2.93,2.93
+portuguese,20,DSS after first period,17.0,17.0
+portuguese,20,DSS at start of year,12.0,12.0
+portuguese,20,Ranking by G1 alone,17.45,17.45
+portuguese,20,Random selection,3.08,3.08
+portuguese,21,DSS after first period,18.0,18.0
+portuguese,21,DSS at start of year,13.0,13.0
+portuguese,21,Ranking by G1 alone,18.27,18.27
+portuguese,21,Random selection,3.24,3.24
+portuguese,22,DSS after first period,19.0,19.0
+portuguese,22,DSS at start of year,14.0,14.0
+portuguese,22,Ranking by G1 alone,19.09,19.09
+portuguese,22,Random selection,3.39,3.39
+portuguese,23,DSS after first period,20.0,20.0
+portuguese,23,DSS at start of year,14.33,14.33
+portuguese,23,Ranking by G1 alone,19.91,19.91
+portuguese,23,Random selection,3.54,3.54
+portuguese,24,DSS after first period,21.0,21.0
+portuguese,24,DSS at start of year,15.33,15.33
+portuguese,24,Ranking by G1 alone,20.73,20.73
+portuguese,24,Random selection,3.7,3.7
+portuguese,25,DSS after first period,22.0,22.0
+portuguese,25,DSS at start of year,15.67,15.67
+portuguese,25,Ranking by G1 alone,21.55,21.55
+portuguese,25,Random selection,3.85,3.85
+portuguese,26,DSS after first period,23.0,23.0
+portuguese,26,DSS at start of year,16.0,16.0
+portuguese,26,Ranking by G1 alone,22.36,22.36
+portuguese,26,Random selection,4.01,4.01
+portuguese,27,DSS after first period,24.0,24.0
+portuguese,27,DSS at start of year,16.67,16.67
+portuguese,27,Ranking by G1 alone,23.18,23.18
+portuguese,27,Random selection,4.16,4.16
+portuguese,28,DSS after first period,24.33,24.33
+portuguese,28,DSS at start of year,17.33,17.33
+portuguese,28,Ranking by G1 alone,24.0,24.0
+portuguese,28,Random selection,4.31,4.31
+portuguese,29,DSS after first period,25.33,25.33
+portuguese,29,DSS at start of year,17.67,17.67
+portuguese,29,Ranking by G1 alone,24.82,24.82
+portuguese,29,Random selection,4.47,4.47
+portuguese,30,DSS after first period,26.33,26.33
+portuguese,30,DSS at start of year,17.67,17.67
+portuguese,30,Ranking by G1 alone,25.64,25.64
+portuguese,30,Random selection,4.62,4.62
+portuguese,31,DSS after first period,27.33,27.33
+portuguese,31,DSS at start of year,18.0,18.0
+portuguese,31,Ranking by G1 alone,26.45,26.45
+portuguese,31,Random selection,4.78,4.78
+portuguese,32,DSS after first period,28.0,28.0
+portuguese,32,DSS at start of year,18.67,18.67
+portuguese,32,Ranking by G1 alone,27.27,27.27
+portuguese,32,Random selection,4.93,4.93
+portuguese,33,DSS after first period,29.0,29.0
+portuguese,33,DSS at start of year,19.0,19.0
+portuguese,33,Ranking by G1 alone,28.09,28.09
+portuguese,33,Random selection,5.08,5.08
+portuguese,34,DSS after first period,30.0,30.0
+portuguese,34,DSS at start of year,19.67,19.67
+portuguese,34,Ranking by G1 alone,28.91,28.91
+portuguese,34,Random selection,5.24,5.24
+portuguese,35,DSS after first period,30.67,30.67
+portuguese,35,DSS at start of year,20.33,20.33
+portuguese,35,Ranking by G1 alone,29.73,29.73
+portuguese,35,Random selection,5.39,5.39
+portuguese,36,DSS after first period,31.0,31.0
+portuguese,36,DSS at start of year,21.0,21.0
+portuguese,36,Ranking by G1 alone,30.55,30.55
+portuguese,36,Random selection,5.55,5.55
+portuguese,37,DSS after first period,31.67,31.67
+portuguese,37,DSS at start of year,21.0,21.0
+portuguese,37,Ranking by G1 alone,31.36,31.36
+portuguese,37,Random selection,5.7,5.7
+portuguese,38,DSS after first period,32.33,32.33
+portuguese,38,DSS at start of year,22.0,22.0
+portuguese,38,Ranking by G1 alone,32.18,32.18
+portuguese,38,Random selection,5.86,5.86
+portuguese,39,DSS after first period,33.33,33.33
+portuguese,39,DSS at start of year,23.0,23.0
+portuguese,39,Ranking by G1 alone,33.0,33.0
+portuguese,39,Random selection,6.01,6.01
+portuguese,40,DSS after first period,34.0,34.0
+portuguese,40,DSS at start of year,24.0,24.0
+portuguese,40,Ranking by G1 alone,33.82,33.82
+portuguese,40,Random selection,6.16,6.16
+portuguese,41,DSS after first period,34.33,34.33
+portuguese,41,DSS at start of year,24.67,24.67
+portuguese,41,Ranking by G1 alone,34.64,34.64
+portuguese,41,Random selection,6.32,6.32
+portuguese,42,DSS after first period,35.0,35.0
+portuguese,42,DSS at start of year,25.0,25.0
+portuguese,42,Ranking by G1 alone,35.45,35.45
+portuguese,42,Random selection,6.47,6.47
+portuguese,43,DSS after first period,35.33,35.33
+portuguese,43,DSS at start of year,25.33,25.33
+portuguese,43,Ranking by G1 alone,36.27,36.27
+portuguese,43,Random selection,6.63,6.63
+portuguese,44,DSS after first period,36.33,36.33
+portuguese,44,DSS at start of year,25.67,25.67
+portuguese,44,Ranking by G1 alone,37.09,37.09
+portuguese,44,Random selection,6.78,6.78
+portuguese,45,DSS after first period,36.33,36.33
+portuguese,45,DSS at start of year,26.33,26.33
+portuguese,45,Ranking by G1 alone,37.91,37.91
+portuguese,45,Random selection,6.93,6.93
+portuguese,46,DSS after first period,37.0,37.0
+portuguese,46,DSS at start of year,27.0,27.0
+portuguese,46,Ranking by G1 alone,38.73,38.73
+portuguese,46,Random selection,7.09,7.09
+portuguese,47,DSS after first period,37.67,37.67
+portuguese,47,DSS at start of year,27.33,27.33
+portuguese,47,Ranking by G1 alone,39.55,39.55
+portuguese,47,Random selection,7.24,7.24
+portuguese,48,DSS after first period,38.0,38.0
+portuguese,48,DSS at start of year,27.33,27.33
+portuguese,48,Ranking by G1 alone,40.36,40.36
+portuguese,48,Random selection,7.4,7.4
+portuguese,49,DSS after first period,39.0,39.0
+portuguese,49,DSS at start of year,28.0,28.0
+portuguese,49,Ranking by G1 alone,41.18,41.18
+portuguese,49,Random selection,7.55,7.55
+portuguese,50,DSS after first period,39.67,39.67
+portuguese,50,DSS at start of year,28.33,28.33
+portuguese,50,Ranking by G1 alone,42.0,42.0
+portuguese,50,Random selection,7.7,7.7
+portuguese,51,DSS after first period,40.67,40.67
+portuguese,51,DSS at start of year,28.67,28.67
+portuguese,51,Ranking by G1 alone,42.67,42.67
+portuguese,51,Random selection,7.86,7.86
+portuguese,52,DSS after first period,41.67,41.67
+portuguese,52,DSS at start of year,28.67,28.67
+portuguese,52,Ranking by G1 alone,43.33,43.33
+portuguese,52,Random selection,8.01,8.01
+portuguese,53,DSS after first period,42.33,42.33
+portuguese,53,DSS at start of year,29.0,29.0
+portuguese,53,Ranking by G1 alone,44.0,44.0
+portuguese,53,Random selection,8.17,8.17
+portuguese,54,DSS after first period,43.0,43.0
+portuguese,54,DSS at start of year,29.67,29.67
+portuguese,54,Ranking by G1 alone,44.67,44.67
+portuguese,54,Random selection,8.32,8.32
+portuguese,55,DSS after first period,43.67,43.67
+portuguese,55,DSS at start of year,29.67,29.67
+portuguese,55,Ranking by G1 alone,45.33,45.33
+portuguese,55,Random selection,8.47,8.47
+portuguese,56,DSS after first period,44.33,44.33
+portuguese,56,DSS at start of year,30.33,30.33
+portuguese,56,Ranking by G1 alone,46.0,46.0
+portuguese,56,Random selection,8.63,8.63
+portuguese,57,DSS after first period,45.0,45.0
+portuguese,57,DSS at start of year,30.33,30.33
+portuguese,57,Ranking by G1 alone,46.67,46.67
+portuguese,57,Random selection,8.78,8.78
+portuguese,58,DSS after first period,45.33,45.33
+portuguese,58,DSS at start of year,30.67,30.67
+portuguese,58,Ranking by G1 alone,47.33,47.33
+portuguese,58,Random selection,8.94,8.94
+portuguese,59,DSS after first period,46.0,46.0
+portuguese,59,DSS at start of year,30.67,30.67
+portuguese,59,Ranking by G1 alone,48.0,48.0
+portuguese,59,Random selection,9.09,9.09
+portuguese,60,DSS after first period,46.33,46.33
+portuguese,60,DSS at start of year,31.67,31.67
+portuguese,60,Ranking by G1 alone,48.67,48.67
+portuguese,60,Random selection,9.24,9.24
