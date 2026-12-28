@@ -18,6 +18,9 @@ st.set_page_config(page_title="EduRiskDSS", page_icon="🎓", layout="wide")
 st.markdown("""<style>
 .block-container {padding: 3.2rem 3rem 4rem; max-width: 1280px;}
 [data-testid="stMetric"] {background: #F3F6F9; border-radius: 6px; padding: 12px 16px;}
+/* Wrap long labels and values instead of cutting them off in a narrow window */
+[data-testid="stMetricValue"] p, [data-testid="stMetricLabel"] p {white-space: normal !important;}
+[data-testid="stMetricValue"] {font-size: 1.75rem;}
 </style>""", unsafe_allow_html=True)
 
 PAGES = {
