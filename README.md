@@ -9,7 +9,7 @@ EduRiskDSS helps academic advisors decide which students to contact first and wi
 ## Structure
 
 ```
-data/raw/          UCI files go here (not committed)
+data/raw/          UCI Student Performance files
 data/processed/    prepared data
 notebooks/         analysis notebooks, run in order
 src/               shared Python code (data loading, models, rules, evaluation)
@@ -28,13 +28,16 @@ run_all.py         prepares data, trains, recommends and evaluates
 pip install -r requirements.txt
 ```
 
-1. Download the dataset: https://archive.ics.uci.edu/dataset/320/student+performance
-2. Unzip it and copy `student-mat.csv` and `student-por.csv` into `data/raw/`.
-3. Build everything: `python run_all.py` (a few minutes), or `python run_all.py --fast` for only what the dashboard needs.
-4. Start the dashboard: `python -m streamlit run app/dashboard.py`
-5. Optional: run the checks with `python -m pytest -q`, or open the notebooks in order.
+1. The two data files are already in `data/raw/`.
+2. Build everything: `python run_all.py` (a few minutes), or `python run_all.py --fast` for only what the dashboard needs.
+3. Start the dashboard: `python -m streamlit run app/dashboard.py`
+4. Optional: run the checks with `python -m pytest -q`, or open the notebooks in order.
 
-Shortcut: after step 2, `start_windows.bat` (Windows) or `bash start_mac.command` (Mac) installs everything and opens the dashboard.
+Shortcut: `start_windows.bat` (Windows) or `bash start_mac.command` (Mac) installs everything and opens the dashboard.
+
+## Data source
+
+Cortez, P. (2008). *Student Performance* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T. Licence: CC BY 4.0. The files are unchanged.
 
 ## Key decisions
 
