@@ -12,9 +12,14 @@ EduRiskDSS helps academic advisors decide which students to contact first and wi
 data/raw/          UCI files go here (not committed)
 data/processed/    prepared data
 notebooks/         analysis notebooks, run in order
-src/               shared Python code (data loading, models, rules)
+src/               shared Python code (data loading, models, rules, evaluation)
 app/               Streamlit advisor dashboard
 reports/figures/   charts for the report and slides
+reports/tables/    evaluation results
+docs/              design diagrams and dashboard screenshots
+tests/             automated checks
+models/            trained models, created by run_all.py (not committed)
+run_all.py         prepares data, trains, recommends and evaluates
 ```
 
 ## Setup
@@ -25,7 +30,11 @@ pip install -r requirements.txt
 
 1. Download the dataset: https://archive.ics.uci.edu/dataset/320/student+performance
 2. Unzip it and copy `student-mat.csv` and `student-por.csv` into `data/raw/`.
-3. Open `notebooks/01_data_setup_and_eda.ipynb` and run all cells.
+3. Build everything: `python run_all.py` (a few minutes), or `python run_all.py --fast` for only what the dashboard needs.
+4. Start the dashboard: `python -m streamlit run app/dashboard.py`
+5. Optional: run the checks with `python -m pytest -q`, or open the notebooks in order.
+
+Shortcut: after step 2, `start_windows.bat` (Windows) or `bash start_mac.command` (Mac) installs everything and opens the dashboard.
 
 ## Key decisions
 
@@ -37,6 +46,12 @@ pip install -r requirements.txt
 
 - [x] Repo structure, data loading, target definition
 - [x] 01 EDA run on real data
-- [ ] 02 Early-warning models
-- [ ] 03 SHAP reasons and intervention rules
-- [ ] Dashboard hand-off
+- [x] 02 Early-warning models
+- [x] 03 SHAP reasons and intervention rules
+- [x] 04 Evaluation
+- [x] Advisor dashboard
+- [x] Design diagrams
+- [ ] Team decision: keep the 53 enrolments with G3 = 0 as fails?
+- [ ] Final report
+- [ ] Presentation slides
+- [ ] AI Usage Declaration
